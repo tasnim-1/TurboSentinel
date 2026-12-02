@@ -1,0 +1,5 @@
+sous_ensemble,moteurs_test,conditions_de_vol,rmse,mae,score_nasa
+FD001,100,1,18.31,12.62,1117.12
+FD002,259,6,16.41,12.34,1762.22
+FD003,100,1,19.68,13.94,1716.09
+FD004,248,6,19.14,14.07,3302.6

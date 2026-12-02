@@ -1,0 +1,8 @@
+modèle,rmse_val,rmse_test,mae_test,score_nasa,moteurs_surestimés
+CNN-LSTM (deep learning),14.48,13.2,9.37,304.03,53
+XGBoost (réglé),18.03,18.31,12.62,1117.12,56
+Gradient Boosting,18.17,18.46,12.95,1101.84,58
+XGBoost,18.29,18.47,12.82,1242.11,57
+Random Forest,18.72,19.85,13.52,1982.19,58
+Ridge (baseline linéaire),21.25,20.87,16.54,1725.73,60
+Moyenne (référence naïve),41.67,41.94,34.83,33354.47,50

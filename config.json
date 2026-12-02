@@ -1,0 +1,18 @@
+{
+  "cap": 125,
+  "business": {
+    "urgent_below": 30,
+    "plan_below": 60,
+    "horizon": 30,
+    "c_fail": 100.0,
+    "c_maint": 10.0,
+    "waste_per_cycle": 0.2
+  },
+  "dataset": {
+    "name": "NASA C-MAPSS (FD001–FD004)",
+    "citation": "A. Saxena et K. Goebel (2008), Turbofan Engine Degradation Simulation Data Set, NASA Ames Prognostics Data Repository."
+  },
+  "model": {
+    "name": "XGBoost (réglé)"
+  }
+}

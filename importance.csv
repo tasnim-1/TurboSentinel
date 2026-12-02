@@ -1,0 +1,16 @@
+variable,importance
+BPR (moy. 10 cycles),6.704585
+T50 (moy. 10 cycles),6.5763397
+Nc (moy. 10 cycles),5.062235
+T30 (moy. 10 cycles),4.2269583
+T24 (moy. 10 cycles),3.6760492
+Ps30 (moy. 10 cycles),3.047133
+NRc (moy. 10 cycles),2.373683
+Nc,1.4832449
+W31 (moy. 10 cycles),1.2857853
+htBleed (moy. 10 cycles),1.2135212
+W32 (moy. 10 cycles),1.212344
+Ps30,1.1646988
+Nf (moy. 10 cycles),1.1612242
+phi,1.057795
+Nc (écart-type 10 cycles),0.79591393
